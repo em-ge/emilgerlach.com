@@ -35,6 +35,10 @@ window.addEventListener("load", () => {
       "--select-color": "royalblue",
       "--select-background-color": "lightgray",
       "--other-background-color": "rgba(0, 0, 0, 0.209)",
+      "--card-background": " #f8f8f6",
+      "--border-color": " #e5e5e5",
+      "--hover-background": " #eeeeeb",
+      "--accent-color": " #777777",
     },
     dark: {
       "--background-color": "rgb(25 25 25 / var(--tw-opacity))",
@@ -43,6 +47,10 @@ window.addEventListener("load", () => {
       "--select-color": "royalblue",
       "--select-background-color": "dimgray",
       "--other-background-color": "rgb(237, 237, 237, 0.6)",
+      "--card-background": " #222222",
+      "--border-color": " #383838",
+      "--hover-background": " #303030",
+      "--accent-color": " #999999",
     },
   };
 
